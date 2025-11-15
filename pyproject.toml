@@ -1,0 +1,10 @@
+[project]
+name = "voice-adk-agent"
+version = "0.1.0"
+description = "Voice ADK Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "google-adk>=1.15.0",
+    "yfinance>=0.2.66",
+]
+
